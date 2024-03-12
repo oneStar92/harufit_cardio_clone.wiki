@@ -8,7 +8,7 @@
 - [개발 기획서](https://github.com/oneStar92/harufit_cardio_clone/wiki/%EA%B0%9C%EB%B0%9C-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## UI 구성안
-- [UI 구성안]()
+- [UI 구성안](https://www.figma.com/file/vOYcYqidikQJ4XJtCcBpru/Untitled?type=design&node-id=0%3A1&mode=design&t=7HBseUEqC5EPYmae-1)
 
 ## 개발 일지
 - [2024.03.12](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.12)
