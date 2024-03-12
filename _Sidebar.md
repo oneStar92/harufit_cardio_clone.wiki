@@ -5,7 +5,7 @@
 ---
 
 ### UI 구성안
-- [UI 구성안]()
+- [UI 구성안](https://www.figma.com/file/vOYcYqidikQJ4XJtCcBpru/Untitled?type=design&node-id=0%3A1&mode=design&t=7HBseUEqC5EPYmae-1)
 ---
 
 ### 개발 일지
