@@ -12,9 +12,7 @@
 
 ## 개발 일지
 - [2024.03.12](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.12)
-- [2024.03.13]()
-- [2024.03.14]()
-- [2024.03.15]()
+- [2024.03.15](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.15)
 - [2024.03.16]()
 - [2024.03.17]()
 - [2024.03.18]()
