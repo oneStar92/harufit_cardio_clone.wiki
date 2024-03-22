@@ -14,6 +14,7 @@
 - [2024.03.18](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.18)
 - [2024.03.19](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.19)
 - [2024.03.20](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.20)
+- [2024.03.22](https://github.com/oneStar92/harufit_cardio_clone/wiki/2024.03.22)
 ---
 
 ### 트러블 슈팅
